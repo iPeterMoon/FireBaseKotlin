@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "396964246540",
+    "project_id": "practica8pedroluna",
+    "storage_bucket": "practica8pedroluna.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396964246540:android:847d8caac5c1de808d2a29",
+        "android_client_info": {
+          "package_name": "com.example.practica8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlV-vHvq3YwL9RkIIWUNlWrECUU6ZMGT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
